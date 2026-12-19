@@ -1,0 +1,16 @@
+{
+  "relay_host": "127.0.0.1",
+  "relay_port": 8765,
+  "tls_ca_cert": "relay.crt",
+  "tls_insecure": false,
+  "tls_cert": "relay.crt",
+  "tls_key": "relay.key",
+  "unattended_enabled": false,
+  "unattended_password": null,
+  "clipboard_sync": true,
+  "clipboard_max_bytes": 262144,
+  "download_url": "",
+  "log_file": "pns_connect.log",
+  "max_fps": 24,
+  "jpeg_quality": 60
+}

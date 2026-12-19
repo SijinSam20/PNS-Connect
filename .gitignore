@@ -1,0 +1,16 @@
+# build outputs (ship via GitHub Releases, not in the repo)
+dist/
+build/
+release/
+*.spec
+
+# secrets and local state - never commit
+config.json
+relay.key
+relay.crt
+*.pem
+pns_connect.log
+
+# python
+__pycache__/
+*.pyc
